@@ -1,0 +1,18 @@
+<div class="card shadow p-4 text-center">
+  <div>
+    {{stock.name}}
+  </div>
+  <div class="card-body">
+    <h5 class="card-title">{{stock.code}}</h5>
+    <p class="card-text">{{stock.exchange}}</p>
+    @if (!stock.favorite) {
+      <button (click)="toggleFavorite()" class="btn btn-primary">Toggle Favorite</button>
+    } @else {
+      <button (click)="toggleFavorite()" class="btn btn-danger">Toggle Favorite</button>
+    }
+  </div>
+  <div>
+    {{stock.price}} €
+  </div>
+  <ng-content></ng-content>
+</div>

@@ -9,8 +9,10 @@
   "author": "Shyam Seshadri (shyamseshadri@gmail.com)",
   "license": "ISC",
   "dependencies": {
+    "24": "^0.0.0",
     "body-parser": "^1.18.2",
-    "express": "^4.16.2",
+    "cors": "^2.8.6",
+    "express": "^4.22.3",
     "jsonwebtoken": "^8.1.1"
   }
 }

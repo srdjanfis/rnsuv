@@ -2,6 +2,13 @@ const express = require('express')
 const bodyParser = require('body-parser');
 var jwt = require('jsonwebtoken');
 const app = express()
+const cors = require('cors');
+
+app.use(cors({
+    origin: 'http://localhost:4200',
+    methods: ['GET', 'POST', 'PUT', 'DELETE'],
+    allowedHeaders: ['Content-Type','X-AUTH-HEADER']
+}));
 
 app.use(bodyParser());
 app.get('/', (req, res) => res.send('Hello World!'));

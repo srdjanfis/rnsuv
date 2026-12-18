@@ -1,0 +1,12 @@
+<div class="container min-vh-100 d-flex justify-content-center align-items-center">
+    <div class="card shadow p-4" style="width: 80%;">
+      <div class="row">
+            @for(stock of (stocks$ | async); track stock.name) {
+                  <div class="col-4">
+                        <app-stock-item [stockSignal]="stock">
+                        </app-stock-item>
+                  </div>
+            }
+      </div>
+</div>
+</div>

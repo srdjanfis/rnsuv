@@ -1,0 +1,50 @@
+<div class="container min-vh-100 d-flex justify-content-center align-items-center">
+    <div class="card shadow p-4" style="width: 100%; max-width: 400px;">
+<div class="row">
+    <h2>Create Stock</h2>
+    <form [formGroup]="form" (ngSubmit)="onSubmit()">
+        <div class="mb-3 stock-name">
+            <label for="name" class="form-label">Name</label>
+            <input id="name" name="name" type="text" class="form-control"
+            placeholder="stock name" formControlName="name">
+        </div>
+        <div class="mb-3 stock-code">
+            <label for="code" class="form-label">Code</label>
+            <input id="code" name="code" type="text" class="form-control"
+            placeholder="stock code" formControlName="code">
+        </div>
+        <div class="mb-3 stock-price">
+            <label for="price" class="form-label">Price</label>
+            <input id="price" name="price" type="number" class="form-control"
+            placeholder="stock price" formControlName="price">
+        </div>
+        <div class="mb-3 stock-previousPrice">
+            <label for="previousPrice" class="form-label">Previous price</label>
+            <input id="previousPrice" name="previousPrice" type="number" class="form-control"
+            placeholder="previous price" formControlName="previousPrice">
+        </div>
+        <div class="mb-3">
+            <label for="stock-exchange" class="form-label">Exchange</label>
+            <select 
+              class="form-select" 
+              name="stock-exchange"
+              formControlName="exchange">
+              @for(exchange of exchanges; track exchange) {
+                <option [value]="exchange">
+                    {{exchange}}
+                </option>
+              }   
+            </select>
+        </div>
+        <div class="mb-3 form-switch">
+            <input class="form-check-input" type="checkbox" name="favorite"
+               role="switch" formControlName="favorite">
+            <label class="form-check-label" for="favorite">
+            Favorite
+            </label>
+        </div>
+    <button type="submit" class="btn btn-primary">Submit</button>
+    </form>
+</div>
+</div>
+</div>
